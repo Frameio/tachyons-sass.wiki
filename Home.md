@@ -1,1 +1,1 @@
-Welcome to the tachyons-sass wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the tachyons-sass wiki!
